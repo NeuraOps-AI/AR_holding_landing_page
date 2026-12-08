@@ -1,0 +1,172 @@
+.home-approach, .home-criteria, .home-focus {
+  color: var(--ink);
+  background: var(--paper);
+}
+.home-approach, .home-criteria, .home-thesis { padding-inline: 7vw; }
+.home-approach { min-height: 100svh; padding-block: 5.1rem 4.25rem; }
+.approach-heading-row {
+  display: grid; grid-template-columns: .6fr 1.5fr .8fr;
+  align-items: end; gap: 6vw;
+}
+.approach-heading-row .eyebrow { align-self: start; }
+.approach-display, .criteria-display, .focus-display {
+  margin: 0; font: 500 clamp(3.65rem,6.3vw,6rem)/.87 var(--sans);
+  letter-spacing: -.072em;
+}
+.approach-display em, .criteria-display em, .focus-display em {
+  font-family: Georgia, serif; font-weight: 400; color: var(--accent);
+}
+.approach-lead, .approach-principle p, .criteria-introduction > p:last-child,
+.investment-form p, .criteria-disclosures p, .focus-description {
+  color: var(--muted); line-height: 1.6;
+}
+.approach-lead { max-width: 315px; margin: 0; font-size: .84rem; }
+.approach-principles { margin-top: 3.2rem; border-top: 1px solid var(--line); }
+.approach-principle {
+  min-height: 138px; border-bottom: 1px solid var(--line); padding-block: 1.4rem;
+  display: grid; grid-template-columns: .16fr 1fr 1.65fr; gap: 2.5vw; align-items: center;
+}
+.approach-principle h3 {
+  grid-column: 2; font: 500 clamp(1.5rem,2.4vw,2.2rem)/1.05 var(--sans);
+  letter-spacing: -.045em; margin: 0;
+}
+.approach-principle p { max-width: 650px; margin: 0; padding-right: 4vw; font-size: .84rem; }
+.home-criteria {
+  display: grid; grid-template-columns: minmax(0,.56fr) minmax(0,1.44fr); gap: 6vw;
+  position: relative; isolation: isolate; overflow: hidden; min-height: 100svh;
+  padding-block: 4.25rem 3.85rem;
+}
+.criteria-count {
+  position: absolute; z-index: -1; left: -2vw; top: 50%; transform: translateY(-50%);
+  color: color-mix(in srgb,var(--ink) 3%,transparent); user-select: none;
+  font: 700 34vw/.85 var(--sans); letter-spacing: -.1em;
+}
+.criteria-introduction { align-self: center; }
+.criteria-display { font-size: clamp(3.5rem,5.3vw,5.25rem); margin: 3.4rem 0 1.85rem; }
+.criteria-introduction > p:last-child { margin: 0; max-width: 390px; font-size: .9rem; }
+.criteria-cards {
+  display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); grid-template-rows: repeat(3,1fr);
+  border-top: 1px solid var(--line); border-left: 1px solid var(--line);
+}
+.investment-form {
+  position: relative; border: solid var(--line); border-width: 0 1px 1px 0;
+  padding: clamp(1.15rem,2.1vw,1.9rem) clamp(1rem,1.7vw,1.6rem) 1.4rem;
+  transition: background .25s ease;
+}
+.form-index, .focus-index {
+  display: inline-block; color: var(--muted); font: 500 .61rem/1.2 var(--mono);
+  letter-spacing: .05em;
+}
+.investment-form h3 {
+  max-width: 16ch; margin: 1.7rem 0 .75rem;
+  font: 500 clamp(1.05rem,1.25vw,1.32rem)/1.07 var(--sans); letter-spacing: -.035em;
+}
+.investment-form p { margin: 0; font-size: .79rem; line-height: 1.48; }
+.form-sign {
+  display: grid; place-items: center; width: 27px; height: 27px;
+  color: var(--accent); border: 1px solid color-mix(in srgb,var(--muted) 55%, transparent);
+  border-radius: 50%; transition: color .2s, background .2s;
+}
+.form-sign::after { content: "+"; font: 400 16px/1 var(--sans); }
+.investment-form .form-sign { position: absolute; right: 1rem; top: 1rem; }
+@media (hover:hover) {
+  .investment-form:hover { background: color-mix(in srgb,var(--surface) 65%,transparent); }
+  .investment-form:hover .form-sign { border-color: var(--accent); background: var(--accent); color: var(--paper); }
+  .investment-form:hover .form-sign::after { content: "✓"; font-size: .8rem; }
+}
+.criteria-disclosures { display: none; }
+.home-focus { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); min-height: 1000px; }
+.focus-photo {
+  position: sticky; top: 0; align-self: start; margin: 0; height: 100svh;
+  min-height: 700px; overflow: hidden; background: var(--surface);
+}
+.focus-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+.focus-photo::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(0deg,color-mix(in srgb,var(--paper) 90%,transparent),transparent 40%);
+}
+.focus-photo figcaption {
+  position: absolute; z-index: 1; bottom: 2.25rem; right: 2.6rem;
+  font: 600 .59rem/1.4 var(--mono); letter-spacing: .13em; text-transform: uppercase;
+}
+.focus-editorial { padding: 1.75rem 6vw 8rem; }
+.focus-display { font-size: clamp(3.4rem,5.6vw,5.65rem); margin: 4.1rem 0 2.3rem; }
+.focus-description { max-width: 560px; margin-bottom: 4rem; font-size: .95rem; line-height: 1.7; }
+.focus-description p { margin: 0 0 1rem; }
+.focus-directory { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.focus-directory li { border-bottom: 1px solid var(--line); }
+.focus-directory a {
+  min-height: 56px; display: grid; grid-template-columns: 3.55rem 1fr; gap: .1rem;
+  align-items: baseline; align-content: center; padding: 1.1rem 0;
+  color: inherit; text-decoration: none; font: 500 .95rem/1.3 var(--sans);
+}
+.focus-directory a:is(:hover,:focus-visible) { color: var(--accent); }
+.home-thesis {
+  display: grid; grid-template-columns: .45fr 2fr .55fr; gap: 5vw; align-items: center;
+  min-height: 610px; padding-block: 5.6rem;
+  background: color-mix(in srgb,var(--accent) 84%,var(--paper)); color: #fff;
+}
+.home-thesis .eyebrow { align-self: start; color: inherit; margin: 0; }
+.thesis-statement { margin: 0; font: 500 clamp(2.95rem,6.2vw,6.15rem)/.98 var(--sans); letter-spacing: -.063em; }
+.thesis-link {
+  align-self: end; justify-self: start; color: inherit; font: 600 .64rem/1.6 var(--mono);
+  letter-spacing: .09em; text-transform: uppercase; text-decoration: none;
+}
+.thesis-link:hover { text-decoration: underline; }
+html[data-theme="dark"] .home-thesis {
+  background: radial-gradient(ellipse at 80% 20%,#123451 0%,transparent 43%),linear-gradient(130deg,#11283c,#07111d);
+  border-block: 1px solid var(--line);
+}
+html[data-theme="dark"] .home-thesis .eyebrow { color: var(--muted); }
+@media (max-width:980px) {
+  .approach-heading-row { grid-template-columns: .5fr 1.5fr; gap: 1.65rem 5vw; }
+  .approach-lead { grid-column: 2; }
+  .approach-principle { grid-template-columns: .23fr 1fr; gap: 1rem 5vw; }
+  .approach-principle p { grid-column: 2; }
+  .home-criteria { grid-template-columns: 1fr; gap: 3.6rem; }
+  .criteria-introduction > p:last-child { max-width: 590px; }
+  .home-focus { grid-template-columns: 1fr; }
+  .focus-photo { position: relative; min-height: 520px; height: 70vw; }
+  .focus-editorial { padding: 6rem 7vw; }
+  .home-thesis { grid-template-columns: .35fr 1.65fr; }
+  .thesis-link { grid-column: 2; }
+}
+@media (max-width:640px) {
+  .home-approach, .home-criteria, .focus-editorial, .home-thesis { padding-inline: 24px; }
+  .home-approach { padding-block: 3.6rem 3.35rem; min-height: auto; }
+  .approach-heading-row { display: block; }
+  .approach-display, .criteria-display, .focus-display {
+    font-size: clamp(3rem,14.6vw,4.1rem);
+  }
+  .approach-display { margin: 1.75rem 0 1.1rem; }
+  .approach-principles { margin-top: 1.85rem; }
+  .approach-principle { min-height: 158px; display: flex; flex-direction: column; align-items: start; justify-content: center; gap: .65rem; }
+  .approach-principle h3 { font-size: 1.8rem; }
+  .home-criteria { padding-block: 5.25rem 5.5rem; gap: 3.25rem; }
+  .criteria-count { font-size: 80vw; left: -8vw; }
+  .criteria-display { margin: 3.25rem 0 1.75rem; }
+  .criteria-cards { display: none; }
+  .criteria-disclosures { display: block; border-top: 1px solid var(--line); }
+  .criteria-disclosures details { border-bottom: 1px solid var(--line); }
+  .criteria-disclosures summary {
+    display: grid; grid-template-columns: 2rem 1fr auto; align-items: center;
+    gap: .7rem; min-height: 76px; padding: .9rem 0; list-style: none; cursor: pointer;
+    font: 500 1.28rem/1.17 var(--sans); letter-spacing: -.035em;
+  }
+  .criteria-disclosures summary::-webkit-details-marker { display: none; }
+  .criteria-disclosures details[open] .form-sign::after { content: "−"; }
+  .criteria-disclosures p { margin: 0; padding: 0 2rem 1.3rem 2.7rem; font-size: .89rem; }
+  .focus-photo { height: 72svh; min-height: 490px; }
+  .focus-photo figcaption { right: 24px; }
+  .focus-editorial { padding-block: 5.3rem 5.65rem; }
+  .focus-display { margin-top: 3.4rem; }
+  .focus-directory a { grid-template-columns: 2.5rem 1fr; }
+  .home-thesis {
+    min-height: 580px; padding-block: 4.65rem; display: flex; flex-direction: column;
+    align-items: start; justify-content: space-between;
+  }
+  .thesis-link { align-self: start; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .investment-form, .form-sign { transition: none; }
+}
